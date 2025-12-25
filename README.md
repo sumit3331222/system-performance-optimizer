@@ -70,41 +70,32 @@ system-performance-optimizer/
 
 ▶️ How to Run the Tool
 1️⃣ Clone or Download
-git clone https://github.com/your-username/system-performance-optimizer.git
+git clone https://github.com/sumit3331222/system-performance-optimizer.git
+
 cd system-performance-optimizer
 
 2️⃣ Make Script Executable
+
 chmod +x optimizer.sh
 
 3️⃣ Run with Root Privileges
+
 sudo ./optimizer.sh
 
 📊 Main Menu Modules
 
 System Summary
-
 RAM Optimization
-
 Junk Cleaner
-
 CPU Performance Boost
-
 Kill Heavy Process
-
 Auto High Load Detection
-
 Service Optimizer
-
 Network Performance Booster
-
 Temperature Monitor
-
 Disk Analyzer & Duplicate Finder
-
 System Update Manager
-
 Benchmark Tests
-
 Full Optimization + Auto Report
 
 📝 Report Generation
@@ -120,53 +111,31 @@ CPU load changes
 Reports are stored inside the logs/ directory.
 
 📸 Screenshots
+<img width="431" height="336" alt="Screenshot 2025-11-30 181112" src="https://github.com/user-attachments/assets/47faafa7-a7f4-4009-985b-ae996063a0c2" />
+<img width="531" height="308" alt="Screenshot 2025-11-30 181202" src="https://github.com/user-attachments/assets/0152e4b2-7a76-40d3-8f63-8fbf47eee59e" />
+<img width="547" height="327" alt="Screenshot 2025-11-30 203930" src="https://github.com/user-attachments/assets/c0189250-1495-4682-8974-398d0cee1c6c" />
+<img width="533" height="258" alt="Screenshot 2025-11-30 210849" src="https://github.com/user-attachments/assets/119f245f-45be-488d-82a4-1f5ce796e0fa" />
 
-📌 Add screenshots inside the screenshots/ folder and reference them here:
-
-screenshots/
-├── main-menu.png
-├── system-summary.png
-├── ram-optimization.png
-├── benchmark.png
-└── report-output.png
-
-
-(Screenshots improve recruiter visibility a lot)
 
 🎯 Use Cases
 
 Cybersecurity & Ethical Hacking labs
-
 Linux system maintenance
-
 DevOps & server optimization
-
 Student academic projects
-
 Performance testing & benchmarking
 
-🧠 Learning Outcomes
-
-Advanced Bash scripting
-
-Linux internals (memory, CPU, disk, services)
-
-Automation & system optimization
-
-Real-world DevOps & SysAdmin skills
 
 🔮 Future Enhancements
 
 GUI version (Zenity / Whiptail)
-
 Web-based dashboard
-
 AI-based auto optimization
-
 Email / Telegram alert system
 
 👤 Author
 
-Sumit
+Sumit :
+
 Cybersecurity & Linux Enthusiast
 📍 India
